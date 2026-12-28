@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050507;
+  --surface: #0D0E12;
+  --surface-elevated: #14161D;
+  --foreground: #F8FAFC;
+  --muted: #94A3B8;
+  --gold: #C5A059;
+  --gold-light: #E2C285;
+  --cyan: #38BDF8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-cyan: var(--cyan);
+  --font-sans: var(--font-plus-jakarta);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050507;
+  color: #F8FAFC;
+}
+
+body {
+  background: #050507;
+  color: #F8FAFC;
+  font-family: var(--font-plus-jakarta), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.6);
+}
+
+/* Luxury glassmorphism */
+.glass-panel {
+  background: rgba(13, 14, 18, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-gold {
+  background: linear-gradient(135deg, rgba(197, 160, 89, 0.08) 0%, rgba(13, 14, 18, 0.8) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #F8FAFC 0%, #E2C285 45%, #C5A059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
